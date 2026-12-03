@@ -1,0 +1,19 @@
+## 3.A. Core Items
+
+1. Collect and use only necessary information. AliasMail will use customer information only to provide the service, deliver messages, prevent abuse, and protect accounts. The company will not sell customer information, use it for targeted advertising, or use it to train AI systems. Employees should question proposals that collect extra data simply because it might be useful for advertising, product development, or future AI features. This policy reflects AliasMail’s belief that people should not have to give up control of personal information just to use an email service.
+
+2. Be honest about what AliasMail can protect. AliasMail will explain that aliases can help keep a customer’s main email address from being shared with websites and businesses, but they do not make a customer anonymous or prevent all email tracking. The company will also explain that it processes information to forward messages. Product descriptions, settings, and customer support should use clear language and avoid promises the service cannot keep. This helps customers make informed choices about which alias to use and when to turn one off.
+
+3. Give customers practical control. Customers should be able to create, manage, block messages through, and turn off aliases without unnecessary difficulty. AliasMail will consider how these controls work on phones and computers and how understandable they are to people with different levels of technical experience. Changes to the service should not make it harder for customers to manage unwanted messages. This policy should guide design decisions and testing, not just the wording on the website.
+
+## 3.B. Board -
+
+I would choose people publicly identified as M3AAWG 68 leaders or speakers because their work connects to AliasMail’s email service and the problems it aims to address, including spam, phishing, scams, and online abuse. Two members bring experience with privacy, human rights, and trust and safety; the third adds deep email-industry experience.
+
+Aisling Kelly is Head of the Cybercrime Division at the Council of Europe’s Directorate General of Human Rights and Rule of Law. She was announced as the M3AAWG 68 keynote speaker. Her keynote addresses cooperation between companies and law enforcement while respecting privacy, data protection, and human rights [4]. I would select her because AliasMail may need to consider requests involving customer information. Her experience could help the board balance abuse prevention and legal cooperation with customers’ privacy and rights.
+
+Mary Youngblood is an M3AAWG Co-Vice Chair with more than 26 years of experience in network abuse, incident response, security, product development, and trust and safety [5]. Her trust and safety experience relates directly to ethical questions about handling abusive messages while avoiding unnecessary harm to customers. I would select her to help AliasMail consider the consequences of its abuse-prevention decisions, including how to protect customers while treating legitimate messages fairly.
+
+Tom Bartel is Chair of the M3AAWG Board of Directors. He has more than 25 years of experience in email, security, and technology, and works with reputation data used by mailbox providers, message security providers, and digital marketers [5]. I would select him for his understanding of how email systems and reputation information affect which messages reach inboxes. He could help AliasMail make informed decisions about forwarding, deliverability, and spam prevention.
+
+Kelly’s work involving privacy, data protection, and human rights, and Youngblood’s trust and safety experience, provide the board’s direct ethical perspectives. Bartel adds practical knowledge of the email systems AliasMail depends on. Together, they would help the company consider customer rights, abuse prevention, and the effects of its technical decisions.
