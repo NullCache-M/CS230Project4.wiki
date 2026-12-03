@@ -1,4 +1,4 @@
-##AliasMail
+## AliasMail
 ## 1: Ethical Business Plan
 * [1.A Company Name](https://github.com/)
 * [1.B Goals](https://github.com/)
