@@ -1,6 +1,6 @@
-## 1.C.1 – OKR 1
+# 1.C.1 – OKR 1
 
-# 1. Objective and Key Result
+## 1. Objective and Key Result
 
 Objective: Help customers use alternate email addresses to share less personal information and control which services can contact them.
 
@@ -8,7 +8,7 @@ Key Result: By the end of the first year after launch, AliasMail will have 1,000
 
 Customers will have different ages, incomes, backgrounds, devices, and levels of technical experience. Websites and businesses receive the aliases. Messages pass through AliasMail and then the customer’s email provider. AliasMail employees and owners maintain the service; email providers deliver messages and help limit spam. Regulators and the public have an interest in how AliasMail protects customer information. Customers want privacy and control, while websites need working addresses for confirmations, receipts, and support.
 
-# 2. Metrics and Experiments
+## 2. Metrics and Experiments
 
 AliasMail will count a customer as monthly active if they receive, reply to, or turn off an alias that month. It will review this number monthly.
 
@@ -16,7 +16,7 @@ For the usability evaluation, 100 customers will use test accounts to create an 
 
 To test for address exposure, AliasMail will send test messages through aliases and check what appears in the receiving inbox. It will test forwarding, replies, and deactivation before launch and after major updates. During the first year, it will also review customer reports and service logs for confirmed cases where an AliasMail error exposed a real address. The target is zero.
 
-# 3. Ethical Impact and Stakeholder Risks
+## 3. Ethical Impact and Stakeholder Risks
 
 The main ethical risk is that AliasMail may fail to hide a customer’s real address. A software error, account break-in, or improper employee access could expose the connection between an alias and a real address. AliasMail also processes messages to forward them. Customers should know this and should not be led to believe the service makes them anonymous or that nobody involved in delivery can access message information.
 
@@ -56,7 +56,7 @@ Mid
 
 Customers face mid financial risk if losing messages affects accounts or purchases, high privacy risk from exposure of their address or messages, mid conflict risk between privacy and websites’ contact needs, and mid rights risk if promised controls fail. Websites face low financial risk, low privacy risk because they receive an alias, mid conflict risk over contact needs, and low rights risk. AliasMail employees and owners face high financial and privacy risks from breaches or mishandling, high conflict risk between business goals and privacy promises, and mid rights risk if customers are not given promised controls. Email providers face mid financial, privacy, and conflict risks from forwarding problems or abuse, and low rights risk. Regulators and the public face low direct financial risk, mid privacy risk if data is exposed, mid conflict risk in balancing privacy and abuse prevention, and mid rights risk if customers are misled.
 
-# 4. Ethical Safeguards
+## 4. Ethical Safeguards
 
 AliasMail will limit access to the connection between aliases and real addresses. Employees will access it only when needed for support or maintenance. The company will set a deletion schedule for delivery records, explain that messages pass through its service, and test that turned-off aliases stop forwarding and replying.
 
